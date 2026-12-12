@@ -1,0 +1,52 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Metro / debug logs
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# secrets & signing
+.env
+.env*.local
+*.jks
+*.keystore
+!android/app/debug.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+release-signing.properties
+android/app/release-signing.properties
+
+# Android build output
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/.kotlin/
+android/local.properties
+android/app/src/main/assets/index.android.bundle
+*.apk
+*.aab
+*.hprof
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# iOS (prebuild output, not tracked)
+/ios
